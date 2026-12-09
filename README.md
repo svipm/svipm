@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Deng Rui - student and open-source builder from Guangdong, China" />
+  <img src="assets/profile-banner.svg" width="100%" alt="Mason Whitfield - software engineer building local-first desktop tools, Portland, OR" />
 </div>
 
 <br />
 
 <div align="center">
-  <strong>I build AI tools, desktop applications, and developer productivity software.</strong><br />
-  <sub>Student · Open-source builder · Guangdong, China</sub>
+  <strong>I build local-first desktop tools and reversible workflows.</strong><br />
+  <sub>Software engineer · Open source · Portland, OR</sub>
 </div>
 
 <br />
@@ -15,15 +15,15 @@
   <tr>
     <td width="33%" valign="top">
       <strong>BUILD</strong><br /><br />
-      <sub>AI tooling, desktop apps, and workflows that make complex software feel simple.</sub>
+      <sub>Desktop tools that make fragile, high-stakes operations boring and reversible.</sub>
     </td>
     <td width="33%" valign="top">
       <strong>CRAFT</strong><br /><br />
-      <sub>Local-first systems, careful interfaces, recoverable operations, and clear boundaries.</sub>
+      <sub>Local-first systems, explicit boundaries, and a rollback path for every write.</sub>
     </td>
     <td width="33%" valign="top">
       <strong>EXPLORE</strong><br /><br />
-      <sub>Rust, developer experience, agentic tools, and the space between design and engineering.</sub>
+      <sub>Rust, developer experience, and the space between design and engineering.</sub>
     </td>
   </tr>
 </table>
@@ -50,7 +50,7 @@
 
 ## 03 / LIVE SIGNAL
 
-<img src="assets/profile-stats.svg" width="100%" alt="Live GitHub statistics for Deng Rui" />
+<img src="assets/profile-stats.svg" width="100%" alt="Live GitHub statistics for Mason Whitfield" />
 
 <img src="assets/language-map.svg" width="100%" alt="Language distribution across public source repositories" />
 
@@ -62,9 +62,9 @@
 
 ## 04 / NOW
 
-> **Building** localization infrastructure and agent-friendly desktop tools.<br />
+> **Building** a localization workbench for Cursor and Claude Desktop that can be undone in one click.<br />
 > **Learning** Rust systems, local-first architecture, and interface craft.<br />
-> **Exploring** the overlap between design, engineering, and AI workflows.
+> **Exploring** where careful engineering meets AI-assisted workflows.
 
 <p align="center">
   <a href="https://github.com/svipm">
